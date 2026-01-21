@@ -1,0 +1,5 @@
+@EndUserText.label: 'Flight Travel Service Definition'
+define service Z1759_TRAVEL {
+  expose Z1759_C_TRAVEL;
+  expose Z1759_C_TravelItem;
+}

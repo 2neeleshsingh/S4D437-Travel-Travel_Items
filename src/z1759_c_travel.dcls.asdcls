@@ -1,0 +1,11 @@
+@EndUserText.label: 'Access Control for Flight Travel (Projection)'
+@MappingRole: true
+define role Z1759_C_TRAVEL {
+    grant
+        select
+            on
+                Z1759_C_TRAVEL
+                    where
+                        inheriting conditions from entity Z1759_R_TRAVEL;
+                        
+}
